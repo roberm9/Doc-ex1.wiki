@@ -1,4 +1,4 @@
-Welcome to the Doc-ex1 wiki!
+# Welcome to the Doc-ex1 wiki!
 Wow!
 Cool!
 Awesome!
